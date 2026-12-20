@@ -57,3 +57,16 @@ This project uses descriptive analysis to identify associations. The observed di
 ## Project Objective
 
 This project demonstrates practical skills in data cleaning, SQL analysis, exploratory data analysis, KPI development, and Power BI dashboard creation.
+
+## Project Structure
+
+healthcare-readmission-analysis/
+│
+├── sql/
+│   └── Healthcare_Readmission_Analysis.sql
+│
+├── Healthcare_Readmission_Analysis.ipynb
+├── Diabetes_Hospital_Readmission_Analysis.pdf
+├── readmission_overview.png
+├── readmission_factors.png
+└── README.md
