@@ -23,6 +23,12 @@ The goal is to understand how patient characteristics, previous hospital visits,
 - Unique patients: 71,518.
 - Each row represents a hospital encounter, not necessarily a unique patient.
 
+## Dataset Source
+
+The dataset used in this project is the Diabetes 130-US Hospitals dataset (1999–2008).
+
+Source: [UCI Machine Learning Repository – Diabetes 130-US Hospitals](https://archive.ics.uci.edu/dataset/296/diabetes+130-us+hospitals+for+years+1999+2008)
+
 ## Data Preparation
 
 The analysis included:
