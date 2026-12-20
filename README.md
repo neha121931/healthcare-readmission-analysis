@@ -46,7 +46,9 @@ The analysis included:
 The report contains two pages:
 
 1. **Readmission Overview** – Overall KPIs and readmission patterns across age groups, diabetes medication status, medical specialty, and admission source.
+   [Readmission Overview](readmission_overview.png)
 2. **Readmission Factors** – Readmission rates by previous hospital visits, length of stay, number of diagnoses, medication count, insulin treatment, and race.
+   [Readmission Factors](readmission_factors.png)
 
 ## Important Limitation
 
