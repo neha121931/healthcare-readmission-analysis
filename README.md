@@ -12,7 +12,7 @@ The goal is to understand how patient characteristics, previous hospital visits,
 
 ## Tools & Technologies
 
-- **SQL Server (SSMS):** Data querying, cleaning, validation, and analysis.
+- **SQL Server (SSMS):** Database creation, data import, data cleaning, data validation, exploratory data analysis, grouping, aggregation, and readmission analysis.
 - **Python (Google Colab):** Data preparation and exploratory analysis.
 - **Power BI:** Interactive dashboard development and data visualization.
 
